@@ -20,4 +20,3 @@ matrices in hardware. Built for the AI Accelerators Hands-on HW Design lab.
 
 <img width="586" height="455" alt="Screenshot_14" src="https://github.com/user-attachments/assets/65f8e83a-af39-4634-ab07-185f34d0b8cc" />
 
-![Waveform](docs/waveform.png)
